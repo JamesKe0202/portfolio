@@ -48,10 +48,16 @@ nav a.active::after{transform:scaleX(1)}
 .hero{padding:clamp(20px,6vh,70px) 0 clamp(28px,5vh,56px)}
 .hero h1{font-family:var(--serif);font-weight:400;line-height:.92;letter-spacing:-.03em;font-size:clamp(3.4rem,13.5vw,12rem)}
 .hero h1.zh{letter-spacing:.08em;line-height:1.05;font-size:clamp(3.4rem,15vw,12rem)}
-.hero p{margin-top:22px;color:var(--muted);font-size:clamp(.8rem,1.4vw,.95rem);letter-spacing:.22em;text-transform:uppercase}
+.hero p{margin-top:clamp(28px,4vw,56px);color:var(--muted);font-size:clamp(.8rem,1.4vw,.95rem);letter-spacing:.22em;text-transform:uppercase}
 .label{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 18px;
   font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .label span:last-child{letter-spacing:.06em;text-transform:none}
+#showreel .label,#work .label{
+  font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.6rem);
+  letter-spacing:-.01em;text-transform:none;color:var(--fg);
+  align-items:flex-end;margin-bottom:22px}
+#showreel .label span:last-child,#work .label span:last-child{
+  font-family:var(--sans);font-size:.8rem;color:var(--muted);letter-spacing:.06em}
 .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden;border:1px solid var(--line)}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .soon{position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;padding:20px;
